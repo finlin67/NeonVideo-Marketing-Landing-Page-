@@ -1,11 +1,18 @@
-<div align="center">
+# NeonVideo Marketing Landing Page
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+## Description
+This application is a high-performance SaaS landing page designed for a video marketing platform, featuring a premium dark mode aesthetic with golden accents. It highlights a complex, interactive "CampaignTile" hero component that utilizes parallax scrolling, dynamic hover effects, and floating animations to engage users immediately. The layout includes responsive feature grids, statistical breakdowns, and a call-to-action section, all styled with utility-first CSS for rapid development. The project demonstrates how to seamlessly integrate advanced motion graphics into a standard React application to boost conversion rates and user retention.
 
-  <h1>Built with AI Studio</h2>
+## Tech Stack
+*   **React 19**: Core component library using functional components and hooks (`useRef`, `useCallback`).
+*   **TypeScript**: Type-safe Javascript for robust application logic.
+*   **Tailwind CSS**: Utility-first CSS framework for styling, gradients, and responsive layouts.
+*   **Framer Motion**: Powerful animation library handling layout transitions, parallax (`useScroll`, `useTransform`), and gesture interactions.
+*   **Lucide React**: Lightweight, consistent SVG icons.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Usage
+1.  **Installation**: Ensure you have Node.js installed, then run `npm install` to install dependencies (React, Framer Motion, Lucide, etc.).
+2.  **Development**: Run `npm run dev` (or your specific start script) to launch the development server.
+3.  **Customization**:
+    *   Modify `components/CampaignTile.tsx` to adjust animation timings or parallax intensity.
+    *   Update `tailwind.config.js` (or the script tag configuration) to change the color palette (currently set to Gold/Ochre/Charcoal).
